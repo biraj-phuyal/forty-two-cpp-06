@@ -1,5 +1,5 @@
 #include "ScalarConverter.hpp"
-#include <iostream>
+#include "ConverterUtils.hpp"
 
 ScalarConverter::ScalarConverter() {}
 
@@ -15,5 +15,14 @@ ScalarConverter& ScalarConverter::operator=(const ScalarConverter& other) {
 ScalarConverter::~ScalarConverter() {}
 
 void ScalarConverter::convert(const std::string& value) {
-    
+    if (FindChar(value))
+        ConvertChar(value);
+    else if (FindInt(value))
+        ConvertInt(value);
+    else if (FindFloat(value))
+        ConvertFloat(value);
+    else if (FindDouble(value))
+        ConvertDouble(value);
+    else
+        PrintImpossible();
 }

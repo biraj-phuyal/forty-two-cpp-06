@@ -1,6 +1,6 @@
 NAME	= convert
-HEADERS =  ScalarConverter.hpp
-SRC		= main.cpp ScalarConverter.cpp
+HEADERS =  ScalarConverter.hpp ConverterUtils.hpp
+SRC		= main.cpp ScalarConverter.cpp FindType.cpp ConvertType.cpp
 OBJ_DIR	= obj
 OBJ		= $(addprefix $(OBJ_DIR)/, $(SRC:.cpp=.o))
 CC		= c++
