@@ -1,5 +1,5 @@
 NAME	= convert
-HEADERS =  ScalarConverter.hpp ConverterUtils.hpp
+HEADERS = ScalarConverter.hpp ConverterUtils.hpp
 SRC		= main.cpp ScalarConverter.cpp FindType.cpp ConvertType.cpp
 OBJ_DIR	= obj
 OBJ		= $(addprefix $(OBJ_DIR)/, $(SRC:.cpp=.o))
